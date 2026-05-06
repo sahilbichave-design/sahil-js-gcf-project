@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Pulse Gym | Join the Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <form id="registrationForm" class="form-card">
+            <div class="form-header">
+                <h2>IRON <span>PULSE</span></h2>
+                <p>Start your transformation today.</p>
+            </div>
+
+            <div class="input-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="John Doe" required>
+                <span class="error-msg">Name is required</span>
+            </div>
+
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="sahilbichave.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+916353600172" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="plan">Membership Plan</label>
+                <select id="plan">
+                    <option value="basic">Basic (Access Only)</option>
+                    <option value="pro">Pro (Trainer Included)</option>
+                    <option value="elite">Elite (All Access + Spa)</option>
+                </select>
+            </div>
+
+            <button type="submit" id="submitBtn">Generate Membership</button>
+            <p class="footer-text">Secure 256-bit SSL Encrypted Connection</p>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
